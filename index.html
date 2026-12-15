@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avantix Pro DZ | الرادار المالي والرقابي</title>
+<style>
+:root{--p:#0f172a;--a:#059669;--d:#dc2626;--w:#d97706;--bg:#f8fafc;--c:#fff;--t:#1e293b;--b:#e2e8f0}
+*{box-sizing:border-box;font-family:system-ui,sans-serif;margin:0;padding:0}
+body{background:var(--bg);color:var(--t);line-height:1.5}
+header{background:var(--p);color:#fff;padding:1.2rem;border-bottom:4px solid var(--a)}
+.w{max-width:1050px;margin:auto;padding:.8rem}
+.badge{background:var(--a);color:#fff;padding:.2rem .7rem;border-radius:99px;font-size:.8rem;font-weight:700}
+nav{display:flex;gap:.4rem;overflow-x:auto;margin-top:.8rem;padding-top:.6rem;border-top:1px solid #334155}
+nav button{background:#1e293b;color:#fff;border:none;padding:.4rem .8rem;border-radius:6px;cursor:pointer;white-space:nowrap}
+nav button:hover{background:var(--a)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:1rem 0}
+.card,.sec{background:var(--c);padding:1rem;border-radius:10px;border:1px solid var(--b);margin-bottom:1rem}
+.val{font-size:1.4rem;font-weight:800;color:var(--p);margin:.2rem 0}
+.al{padding:.8rem;border-radius:8px;margin:.6rem 0;border-right:4px solid;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.ad{background:#fee2e2;border-color:var(--d)}.aw{background:#fef3c7;border-color:var(--w)}.ai{background:#e0f2fe;border-color:#0284c7}
+.btn{padding:.45rem .9rem;border:none;border-radius:6px;font-weight:700;cursor:pointer;color:#fff}
+.bp{background:var(--p)}.ba{background:var(--a)}.bd{background:var(--d)}
+input,select{width:100%;padding:.5rem;border:1px solid var(--b);border-radius:6px;margin-top:.2rem}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:.5rem}
+th,td{padding:.6rem;text-align:right;border-bottom:1px solid var(--b)}th{background:#f1f5f9}
+.chat{background:#f1f5f9;padding:.8rem;border-radius:8px;max-height:200px;overflow-y:auto;margin:.6rem 0}
+.msg{padding:.5rem .8rem;border-radius:6px;margin-bottom:.4rem;max-width:85%;font-size:.85rem}
+.mb{background:#fff;border:1px solid var(--b)}.mu{background:var(--p);color:#fff;margin-right:auto}
+.chip{background:#e2e8f0;border:none;padding:.3rem .7rem;border-radius:99px;font-size:.75rem;cursor:pointer;margin:.2rem}
+.wa{background:#dcf8c6;border:1px solid #25d366;padding:.8rem;border-radius:8px;font-size:.85rem;margin-top:.6rem}
+footer{text-align:center;padding:1.5rem;color:#64748b;font-size:.8rem}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem">
+<div><b style="color:#34d399">AVANTIX</b><h1>Avantix Pro DZ</h1><small>الرادار المالي والامتثال الجبائي الاستباقي (Middleware)</small></div>
+<span class="badge">✨ نسخة MVP التنفيذية</span></div>
+<nav><button onclick="go('k')">📊 لوحة القيادة</button><button onclick="go('m')">📉 رادار الأسعار</button><button onclick="go('t')">⚖ الجباية G50</button><button onclick="go('o')">📄 القارئ الذكي</button><button onclick="go('c')">🤖 المساعد & واتساب</button></nav>
+</div></header>
+
+<div class="w" id="k">
+<div class="grid">
+<div class="card"><small>السيولة المتاحة</small><div class="val">4,850,000 دج</div><small style="color:var(--a)">▲ تغطي الالتزامات بـ 185%</small></div>
+<div class="card"><small>صافي الربح (الشهر)</small><div class="val">642,500 دج</div><small>الهامش الصافي: <b>16.4%</b></small></div>
+<div class="card"><small>خسائر محتملة مرصودة</small><div class="val" style="color:var(--d)">118,000 دج</div><small style="color:var(--d)">تآكل هامش + مخزون راكد</small></div>
+<div class="card"><small>الالتزام الجبائي G50</small><div class="val">184,200 دج</div><small style="color:var(--w)">⏳ متبقي 5 أيام</small></div>
+</div>
+
+<div class="sec"><h3>🚨 تنبيهات الرقابة الاستباقية</h3>
+<div class="al ad"><div><b>تآكل هامش: زيت محركات 5W40 - 5L</b><br><small>سعر الشراء ارتفع من 3,200 إلى 3,850 دج (+20.3%) وسعر البيع 4,000 دج (الربح 3.7% فقط!)</small></div><button class="btn bd" onclick="fix()">تعديل السعر آلياً</button></div>
+<div class="al aw"><div><b>تنبيه جبائي: تصريح G50 واشتراكات CNAS</b><br><small>آخر أجل 20 من الشهر لتفادي غرامة 10% (18,420 دج).</small></div><button class="btn bp" onclick="go('t')">التفاصيل</button></div>
+<div class="al ai"><div><b>رادار المخزون الراكد (+90 يوماً)</b><br><small>14 صنفاً بقيمة 410,000 دج مجمدة منذ 3 أشهر. يُنصح بتخفيض 15%.</small></div></div>
+</div>
+
+<div class="sec" id="m"><h3>📉 محاكي كشف تآكل هوامش الربح</h3>
+<div class="grid">
+<div><small>الصنف</small><input id="pn" value="زيت محركات 5W40 - 5L"></div>
+<div><small>الشراء القديم (دج)</small><input type="number" id="oc" value="3200"></div>
+<div><small>الشراء الجديد (دج)</small><input type="number" id="nc" value="3850"></div>
+<div><small>البيع الحالي (دج)</small><input type="number" id="sp" value="4000"></div>
+<div><small>الهامش المستهدف (%)</small><input type="number" id="tm" value="25"></div>
+</div>
+<button class="btn ba" onclick="calc()">🔍 حساب السعر الوقائي</button>
+<div id="mr" style="margin-top:.7rem;padding:.7rem;background:#f1f5f9;border-radius:6px;font-weight:700">السعر الوقائي المقترح لهامش 25%: <span style="color:var(--a)">4,815 دج</span></div>
+</div>
+
+<div class="sec"><h3>📦 رادار المخزون الراكد والمنتهي</h3><div style="overflow-x:auto"><table>
+<tr><th>الصنف</th><th>الكمية</th><th>القيمة</th><th>الحالة</th><th>التوصية</th></tr>
+<tr><td>قطع غيار مضخات B12</td><td>25</td><td>225,000 دج</td><td>راكد 112 يوم</td><td>تخفيض 15%</td></tr>
+<tr><td>مواد تغليف بلاستيكية</td><td>140</td><td>185,000 دج</td><td>راكد 65 يوم</td><td>عروض ترويجية</td></tr>
+<tr><td>محاليل كيميائية</td><td>12</td><td>96,000 دج</td><td style="color:var(--d)">تنتهي خلال 18 يوم</td><td>تصفية عاجلة</td></tr>
+</table></div></div>
+
+<div class="sec" id="t"><h3>⚖ الرادار الجبائي وشبه الجبائي (الجزائر 2026)</h3><div style="overflow-x:auto"><table>
+<tr><th>التصريح</th><th>الهيئة</th><th>آخر أجل</th><th>المبلغ</th><th>الحالة</th></tr>
+<tr><td><b>تصريح G50</b></td><td>DGI</td><td>20 من الشهر</td><td>184,200 دج</td><td style="color:var(--d)"><b>متبقي 5 أيام</b></td></tr>
+<tr><td><b>اشتراكات CNAS</b></td><td>CNAS</td><td>30 من الشهر</td><td>92,400 دج</td><td style="color:var(--a)">جاهز للدفع</td></tr>
+<tr><td><b>الميزانية السنوية Bilan</b></td><td>DGI</td><td>30 أفريل</td><td>قيد التحضير</td><td>مجدول</td></tr>
+<tr><td><b>اشتراك CASNOS</b></td><td>CASNOS</td><td>30 جوان</td><td>64,800 دج</td><td>مجدول</td></tr>
+</table></div></div>
+
+<div class="sec" id="o"><h3>🛡 المدقق الآلي للفواتير & الربط (Middleware)</h3>
+<div class="al ad"><div><b>فاتورة مرفوضة (#INV-2026-884)</b><br><small>شركة الأمل للتوزيع: رقم NIF من 13 رقماً فقط (ينقصه رقمان)، يهدد برفض خصم TVA بـ 38,000 دج.</small></div></div>
+<div class="grid"><div><small>برنامج المحاسبة</small><select><option>PC Compta / PC Stock</option><option>Sage 100</option><option>Odoo ERP</option><option>Excel / CSV</option></select></div></div>
+<button class="btn bp" onclick="alert('🔄 تمت المزامنة اللحظية')">🔄 مزامنة</button>
+<button class="btn ba" onclick="ocr()">📸 مسح فاتورة OCR</button>
+<div id="oo" style="margin-top:.7rem;padding:.7rem;background:#f8fafc;border:1px solid var(--b);border-radius:6px;font-size:.85rem">✅ <b>فاتورة مدققة:</b> SARL EL-BARAKA | NIF: 001916098765432 ✅ | HT: 250,000 دج | TVA: 47,500 دج | TTC: 297,500 دج</div>
+</div>
+
+<div class="sec" id="c"><h3>🤖 المساعد المالي التفاعلي (Avantix AI Copilot)</h3>
+<div><button class="chip" onclick="ask('كم صافي ربحنا؟')">كم صافي ربحنا؟</button><button class="chip" onclick="ask('الفواتير لي فيها مشكل؟')">الفواتير لي فيها مشكل؟</button><button class="chip" onclick="ask('شحال نخلص في G50؟')">شحال نخلص في G50؟</button></div>
+<div class="chat" id="cb"><div class="msg mb">مرحباً! أنا <b>Avantix AI Copilot</b>. اسألني بالعربية، الدارجة، أو الفرنسية.</div></div>
+<div style="display:flex;gap:.4rem"><input id="ci" placeholder="اكتب سؤالك هنا..."><button class="btn ba" onclick="send()">إرسال</button></div>
+<div class="wa"><b>Avantix Pro Alert 🤖 20:00 (واتساب)</b><br>📊 مبيعات اليوم: 345,000 دج | صافي الربح: 58,400 دج | السيولة: 4,850,000 دج<br>⚠ تنبيهات: 1. ارتفاع زيت 5W40 (+20%). 2. متبقي 5 أيام لـ G50 (184,200 دج). <button class="btn bp" style="padding:.2rem .6rem;font-size:.75rem" onclick="alert('✅ أُرسل التقرير للواتساب')">إرسال تجريبي</button></div>
+</div>
+</div>
+
+<footer>منصة <b>Avantix Pro DZ</b> — إعداد وتطوير: محاسب إداري رئيسي ومراقب مالي (خبرة 15 سنة) | نموذج MVP لحاضنة ANPT ووسم مشروع مبتكر.</footer>
+
+<script>
+function go(i){document.getElementById(i).scrollIntoView({behavior:'smooth'})}
+function fix(){document.getElementById('sp').value=4815;calc();go('m')}
+function calc(){let n=document.getElementById('pn').value,c=+document.getElementById('nc').value||0,s=+document.getElementById('sp').value||0,t=+document.getElementById('tm').value||20,cm=s>0?(((s-c)/s)*100).toFixed(1):0,sg=Math.ceil(c*(1+t/100));document.getElementById('mr').innerHTML='الصنف <b>'+n+'</b>: الهامش الحالي <b>'+cm+'%</b>. السعر الوقائي المقترح: <span style="color:#059669">'+sg.toLocaleString()+' دج</span>'}
+function ocr(){let o=document.getElementById('oo');o.innerHTML='⏳ جاري التدقيق...';setTimeout(()=>{o.innerHTML='✅ <b>تم الاستخراج:</b> EURL MAGHREB LOGISTIQUE | NIF: 002116045123987 ✅ | HT: 180,000 دج | TVA: 34,200 دج | TTC: 214,200 دج'},600)}
+function ask(q){document.getElementById('ci').value=q;send()}
+ 58,400 دج | السيولة: 4,850,000 دج<br>⚠ تنبيهات: 1. ارتفاع زيت 5W40 (+20%). 2. متبقي 5 أيام لـ G50 (184,200 دج). <button class="btn bp" style="padding:.2rem .6rem;font-size:.75rem" onclick="alert('✅ أُرسل التقرير للواتساب')">إرسال تجريبي</button></div>
+</div>
+</div>
+
+<footer>منصة <b>Avantix Pro DZ</b> — إعداد وتطوير: محاسب إداري رئيسي ومراقب مالي (خبرة 15 سنة) | نموذج MVP لحاضنة ANPT ووسم مشروع مبتكر.</footer>
+
+<script>
+function go(i){document.getElementById(i).scrollIntoView({behavior:'smooth'})}
+function fix(){document.getElementById('sp').value=4815;calc();go('m')}
+function calc(){let n=document.getElementById('pn').value,c=+document.getElementById('nc').value||0,s=+document.getElementById('sp').value||0,t=+document.getElementById('tm').value||20,cm=s>0?(((s-c)/s)*100).toFixed(1):0,sg=Math.ceil(c*(1+t/100));document.getElementById('mr').innerHTML='الصنف <b>'+n+'</b>: الهامش الحالي <b>'+cm+'%</b>. السعر الوقائي المقترح: <span style="color:#059669">'+sg.toLocaleString()+' دج</span>'}
+function ocr(){let o=document.getElementById('oo');o.innerHTML='⏳ جاري التدقيق...';setTimeout(()=>{o.innerHTML='✅ <b>تم الاستخراج:</b> EURL MAGHREB LOGISTIQUE | NIF: 002116045123987 ✅ | HT: 180,000 دج | TVA: 34,200 دج | TTC: 214,200 دج'},600)}
+function ask(q){document.getElementById('ci').value=q;send()}
+function send(){let i=document.getElementById('ci'),q=i.value.trim();if(!q)return;let b=document.getElementById('cb');b.innerHTML+='<div class="msg mu">'+q+'</div>';let r='الوضع المالي مستقر بسيولة 4,850,000 دج.';if(q.includes('ربح'))r='صافي الربح التقديري: <b>642,500 دج</b> (16.4%).';else if(q.includes('فواتير')||q.includes('مشكل'))r='فاتورة مرفوضة (#INV-2026-884) لنقص رقمين في NIF (13 بدل 15)، تهدد بضياع TVA بقيمة 38,000 دج.';else if(q.includes('G50')||q.includes('نخلص'))r='المبلغ التقديري لـ <b>G50</b> هو <b>184,200 دج</b> (آخر أجل 20 من الشهر).';b.innerHTML+='<div class="msg mb">'+r+'</div>';i.value='';b.scrollTop=b.scrollHeight}
+</script>
+</body>
+</html>
